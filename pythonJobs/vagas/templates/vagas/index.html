@@ -1,0 +1,32 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="text-center mb-5">
+    <h1 class="display-5 fw-bold">Oportunidades Python</h1>
+    <p class="lead text-muted">A plataforma simples para devs Full Stack.</p>
+</div>
+
+<div class="row justify-content-center mb-5">
+    <div class="col-md-8">
+        <div class="input-group input-group-lg shadow-sm">
+            <input type="text" class="form-control border-0" placeholder="Ex: Django, FastAPI, Remoto...">
+            <button class="btn btn-dark px-4">Buscar</button>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <!-- Exemplo de Card -->
+    <div class="col-md-4">
+        <div class="card h-100 p-3 shadow-sm">
+            <div class="d-flex justify-content-between">
+                <span class="badge bg-success-subtle text-success mb-2">Remoto</span>
+                <small class="text-muted">2d atrás</small>
+            </div>
+            <h5 class="fw-bold">Backend Developer Junior</h5>
+            <p class="text-muted small">Stack: Python, Django, Docker</p>
+            <button class="btn btn-outline-primary btn-sm mt-auto">Detalhes</button>
+        </div>
+    </div>
+</div>
+{% endblock %}

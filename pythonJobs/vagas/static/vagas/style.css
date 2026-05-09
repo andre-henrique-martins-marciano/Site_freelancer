@@ -1,0 +1,39 @@
+:root {
+    --primary-python: #3776ab;
+    --secondary-python: #ffd43b;
+    --bg-light: #f8f9fa;
+}
+
+body {
+    background-color: var(--bg-light);
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+.navbar {
+    background-color: var(--primary-python) !important;
+}
+
+.card {
+    border: none;
+    border-radius: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+}
+
+.btn-primary {
+    background-color: var(--primary-python);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: #2b5b84;
+}
+
+/* Estilo para o Dashboard */
+.stat-card {
+    border-left: 5px solid var(--primary-python);
+}

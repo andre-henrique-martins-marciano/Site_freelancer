@@ -1,0 +1,68 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="d-flex justify-content-between align-items-center mb-4">
+    <h2 class="fw-bold">Dashboard do Recrutador</h2>
+    <button class="btn btn-success fw-bold" data-bs-toggle="modal" data-bs-target="#modalVaga">
+        <i class="bi bi-plus-lg me-2"></i>Nova Vaga
+    </button>
+</div>
+
+<div class="row g-3 mb-4">
+    <div class="col-md-3">
+        <div class="card p-3 stat-card shadow-sm">
+            <small class="text-muted fw-bold">VAGAS ABERTAS</small>
+            <h3 class="mb-0">08</h3>
+        </div>
+    </div>
+</div>
+
+<div class="table-responsive bg-white rounded shadow-sm p-3">
+    <table class="table align-middle">
+        <thead class="table-light">
+            <tr>
+                <th>Vaga</th>
+                <th>Inscritos</th>
+                <th>Status</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Dev Full Stack Python</strong></td>
+                <td>25 candidatos</td>
+                <td><span class="badge bg-success">Ativa</span></td>
+                <td>
+                    <button class="btn btn-sm btn-light border"><i class="bi bi-pencil"></i></button>
+                    <button class="btn btn-sm btn-outline-danger"><i class="bi bi-trash"></i></button>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<!-- Modal de Cadastro -->
+<div class="modal fade" id="modalVaga" tabindex="-1">
+    <div class="modal-dialog">
+        <div class="modal-content border-0 shadow">
+            <div class="modal-header border-0">
+                <h5 class="modal-title fw-bold">Cadastrar Oportunidade</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <form id="vagaForm">
+                    <div class="mb-3">
+                        <label class="form-label">Título da Vaga</label>
+                        <input type="text" class="form-control" name="titulo">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Descrição Completa</label>
+                        <textarea class="form-control" rows="4" name="descricao"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100 py-2">Publicar</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
